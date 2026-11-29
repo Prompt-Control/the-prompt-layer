@@ -1,6 +1,13 @@
 {
-  "generated": "2026-11-28T18:39:10.144Z",
+  "generated": "2026-11-29T08:01:05.179Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a pho...",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "isoDate": "2026-11-28T18:54:58.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "Android’s DIY widgets are a bit of vibe-coding fun",
@@ -28,13 +35,6 @@
       "summary": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon...",
       "link": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
       "isoDate": "2026-11-25T17:44:51.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Nothing offers a full look at its AI earbuds and charging case",
-      "summary": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can recor...",
-      "link": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-      "isoDate": "2026-11-25T16:00:59.000Z"
     }
   ]
 }
