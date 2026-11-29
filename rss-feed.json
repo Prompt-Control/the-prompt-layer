@@ -1,6 +1,13 @@
 {
-  "generated": "2026-11-29T17:13:59.895Z",
+  "generated": "2026-11-29T23:23:39.533Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will als...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "isoDate": "2026-11-29T21:43:48.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
@@ -28,13 +35,6 @@
       "summary": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated video...",
       "link": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
       "isoDate": "2026-11-25T21:51:26.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-      "summary": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon...",
-      "link": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-      "isoDate": "2026-11-25T17:44:51.000Z"
     }
   ]
 }
