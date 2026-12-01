@@ -1,6 +1,27 @@
 {
-  "generated": "2026-11-30T16:17:34.867Z",
+  "generated": "2026-12-01T07:21:52.348Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident ...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "isoDate": "2026-11-30T23:06:28.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connecte...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "isoDate": "2026-11-30T20:32:52.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "summary": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images\t\n\nApple sued OpenAI for allegedly stealing trade secre...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "isoDate": "2026-11-30T19:14:07.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
@@ -14,27 +35,6 @@
       "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier mod...",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
       "isoDate": "2026-11-30T15:10:04.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-      "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are suppose...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-      "isoDate": "2026-11-30T15:03:11.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365...",
-      "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "isoDate": "2026-11-30T13:14:30.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will als...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "isoDate": "2026-11-29T21:43:48.000Z"
     }
   ]
 }
