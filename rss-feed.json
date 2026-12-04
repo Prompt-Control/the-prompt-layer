@@ -1,6 +1,20 @@
 {
-  "generated": "2026-12-04T06:26:04.604Z",
+  "generated": "2026-12-04T15:26:32.072Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in Novemb...",
+      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "isoDate": "2026-12-04T13:57:34.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "summary": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo ...",
+      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "isoDate": "2026-12-04T12:00:00.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "Silicon Valley, is this your king?",
@@ -21,20 +35,6 @@
       "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new compla...",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
       "isoDate": "2026-12-03T20:22:46.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog...",
-      "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "isoDate": "2026-12-03T18:00:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "My AI shopping agent failed me on Black Friday",
-      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the we...",
-      "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "isoDate": "2026-12-03T17:42:52.000Z"
     }
   ]
 }
