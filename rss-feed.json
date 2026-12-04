@@ -1,40 +1,40 @@
 {
-  "generated": "2026-12-01T07:21:52.348Z",
+  "generated": "2026-12-04T06:26:04.604Z",
   "items": [
     {
       "source": "The Verge AI",
-      "title": "Anthropic says its AI hasn’t broken current encryption standards",
-      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident ...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-      "isoDate": "2026-11-30T23:06:28.000Z"
+      "title": "Silicon Valley, is this your king?",
+      "summary": "This guy is a genius? Him? | Bloomberg via Getty Images\t\n\nYou know, I was told by a lot of AI-boosters that Jensen Huang was an indispensabl...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "isoDate": "2026-12-03T23:15:00.000Z"
     },
     {
       "source": "The Verge AI",
-      "title": "The College Board says SAT test taker data was breached with help from AI",
-      "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connecte...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-      "isoDate": "2026-11-30T20:32:52.000Z"
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's prob...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "isoDate": "2026-12-03T22:59:14.000Z"
     },
     {
       "source": "The Verge AI",
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "summary": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images\t\n\nApple sued OpenAI for allegedly stealing trade secre...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "isoDate": "2026-11-30T19:14:07.000Z"
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new compla...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "isoDate": "2026-12-03T20:22:46.000Z"
     },
     {
       "source": "The Verge AI",
-      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-      "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with...",
-      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-      "isoDate": "2026-11-30T15:15:41.000Z"
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog...",
+      "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "isoDate": "2026-12-03T18:00:00.000Z"
     },
     {
       "source": "The Verge AI",
-      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-      "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier mod...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-      "isoDate": "2026-11-30T15:10:04.000Z"
+      "title": "My AI shopping agent failed me on Black Friday",
+      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the we...",
+      "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "isoDate": "2026-12-03T17:42:52.000Z"
     }
   ]
 }
