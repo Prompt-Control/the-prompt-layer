@@ -1,6 +1,13 @@
 {
-  "generated": "2026-12-04T15:26:32.072Z",
+  "generated": "2026-12-04T22:48:45.420Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "summary": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images\t\n\nPr...",
+      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "isoDate": "2026-12-04T18:45:03.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "DoorDash systems were hacked using ‘automated AI tools’",
@@ -28,13 +35,6 @@
       "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's prob...",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
       "isoDate": "2026-12-03T22:59:14.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new compla...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "isoDate": "2026-12-03T20:22:46.000Z"
     }
   ]
 }
