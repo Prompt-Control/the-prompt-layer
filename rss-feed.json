@@ -1,6 +1,20 @@
 {
-  "generated": "2026-12-05T12:43:14.929Z",
+  "generated": "2026-12-05T20:58:01.053Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "isoDate": "2026-12-05T19:49:32.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, ...",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "isoDate": "2026-12-05T15:00:00.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "Trump is flip-flopping on Jensen Huang — or is he?",
@@ -21,20 +35,6 @@
       "summary": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo ...",
       "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
       "isoDate": "2026-12-04T12:00:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Silicon Valley, is this your king?",
-      "summary": "This guy is a genius? Him? | Bloomberg via Getty Images\t\n\nYou know, I was told by a lot of AI-boosters that Jensen Huang was an indispensabl...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "isoDate": "2026-12-03T23:15:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's prob...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "isoDate": "2026-12-03T22:59:14.000Z"
     }
   ]
 }
