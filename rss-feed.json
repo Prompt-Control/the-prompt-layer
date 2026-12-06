@@ -1,6 +1,13 @@
 {
-  "generated": "2026-12-06T09:57:00.271Z",
+  "generated": "2026-12-06T18:24:47.313Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "YouTube is demonetizing AI music",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer h...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "isoDate": "2026-12-06T16:21:15.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
@@ -28,13 +35,6 @@
       "summary": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images\t\n\nPr...",
       "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
       "isoDate": "2026-12-04T18:45:03.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in Novemb...",
-      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "isoDate": "2026-12-04T13:57:34.000Z"
     }
   ]
 }
