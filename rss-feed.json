@@ -1,6 +1,20 @@
 {
-  "generated": "2026-12-07T09:07:29.059Z",
+  "generated": "2026-12-07T23:25:03.946Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by B...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "isoDate": "2026-12-07T18:26:12.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Welcome to the age of AI paranoia",
+      "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machin...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "isoDate": "2026-12-07T12:30:00.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "Apple could build an App Store for AI agents",
@@ -21,20 +35,6 @@
       "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Pala...",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
       "isoDate": "2026-12-05T22:46:47.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "isoDate": "2026-12-05T19:49:32.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, ...",
-      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "isoDate": "2026-12-05T15:00:00.000Z"
     }
   ]
 }
