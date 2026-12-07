@@ -1,6 +1,13 @@
 {
-  "generated": "2026-12-06T18:24:47.313Z",
+  "generated": "2026-12-07T00:44:42.180Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "Apple could build an App Store for AI agents",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had bee...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "isoDate": "2026-12-06T19:11:59.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "YouTube is demonetizing AI music",
@@ -28,13 +35,6 @@
       "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, ...",
       "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
       "isoDate": "2026-12-05T15:00:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "summary": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images\t\n\nPr...",
-      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "isoDate": "2026-12-04T18:45:03.000Z"
     }
   ]
 }
