@@ -1,40 +1,40 @@
 {
-  "generated": "2026-12-09T05:16:40.804Z",
+  "generated": "2026-12-09T19:30:08.201Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaw...",
+      "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "isoDate": "2026-12-09T18:20:18.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "The transition to post-quantum cryptography is urgent but confusing",
+      "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "isoDate": "2026-12-09T17:34:17.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and ...",
+      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "isoDate": "2026-12-09T14:30:00.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "summary": "New York Governor Kathy Hochul. | AFP via Getty Images\t\n\nNew York Governor Kathy Hochul announced hundreds of regulatory reforms and changes...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "isoDate": "2026-12-09T12:00:00.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
       "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its ann...",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
       "isoDate": "2026-12-08T21:31:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as...",
-      "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-      "isoDate": "2026-12-08T19:40:46.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, coll...",
-      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-      "isoDate": "2026-12-08T18:21:20.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Canva’s new AI agent can design across its entire platform",
-      "summary": "Cora can reference templates from across Canva to generate a design. | Image: Canva\t\n\nCanva says it is upgrading its platform with a new AI ...",
-      "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "isoDate": "2026-12-08T18:00:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-      "summary": "Google worked with creators to create custom styles you can use with Gemini and Nano Banana 3.\t\n\nGoogle is announcing its new Nano Banana 3 ...",
-      "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-      "isoDate": "2026-12-08T17:00:00.000Z"
     }
   ]
 }
