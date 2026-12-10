@@ -1,6 +1,13 @@
 {
-  "generated": "2026-12-09T19:30:08.201Z",
+  "generated": "2026-12-10T08:37:33.855Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" includin...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "isoDate": "2026-12-09T23:19:04.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
@@ -28,13 +35,6 @@
       "summary": "New York Governor Kathy Hochul. | AFP via Getty Images\t\n\nNew York Governor Kathy Hochul announced hundreds of regulatory reforms and changes...",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
       "isoDate": "2026-12-09T12:00:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its ann...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "isoDate": "2026-12-08T21:31:00.000Z"
     }
   ]
 }
