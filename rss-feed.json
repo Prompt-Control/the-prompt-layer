@@ -1,6 +1,20 @@
 {
-  "generated": "2026-12-11T18:44:39.195Z",
+  "generated": "2026-12-12T09:57:53.659Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give ba...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "isoDate": "2026-12-11T23:13:05.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively f...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "isoDate": "2026-12-11T19:00:00.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "The minimalist phones are starting to figure it out",
@@ -21,20 +35,6 @@
       "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means th...",
       "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
       "isoDate": "2026-12-11T13:00:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with yo...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "isoDate": "2026-12-11T09:07:13.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, w...",
-      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "isoDate": "2026-12-10T21:59:56.000Z"
     }
   ]
 }
