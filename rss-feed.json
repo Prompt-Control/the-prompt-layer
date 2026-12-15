@@ -1,40 +1,40 @@
 {
-  "generated": "2026-12-14T05:56:59.326Z",
+  "generated": "2026-12-15T18:13:40.660Z",
   "items": [
     {
       "source": "The Verge AI",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an expe...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "isoDate": "2026-12-12T19:13:02.000Z"
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and othe...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "isoDate": "2026-12-15T16:46:04.000Z"
     },
     {
       "source": "The Verge AI",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communiti...",
-      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "isoDate": "2026-12-12T17:24:57.000Z"
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an expe...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "isoDate": "2026-12-15T16:30:00.000Z"
     },
     {
       "source": "The Verge AI",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, bu...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "isoDate": "2026-12-12T12:00:00.000Z"
+      "title": "Public’s new trading platform is built around AI",
+      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "isoDate": "2026-12-15T16:03:16.000Z"
     },
     {
       "source": "The Verge AI",
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give ba...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "isoDate": "2026-12-11T23:13:05.000Z"
+      "title": "In 2026, AI entertainment was still too sloppy for its own good",
+      "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created wi...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "isoDate": "2026-12-15T12:00:00.000Z"
     },
     {
       "source": "The Verge AI",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively f...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "isoDate": "2026-12-11T19:00:00.000Z"
+      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers fr...",
+      "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "isoDate": "2026-12-15T11:30:59.000Z"
     }
   ]
 }
