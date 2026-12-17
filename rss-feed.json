@@ -1,6 +1,13 @@
 {
-  "generated": "2026-12-17T07:50:27.178Z",
+  "generated": "2026-12-17T14:41:14.937Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If...",
+      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "isoDate": "2026-12-17T13:30:00.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "You can talk to Muse on Meta’s AI smart glasses now",
@@ -28,13 +35,6 @@
       "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The co...",
       "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
       "isoDate": "2026-12-16T15:45:27.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "isoDate": "2026-12-16T13:13:06.000Z"
     }
   ]
 }
