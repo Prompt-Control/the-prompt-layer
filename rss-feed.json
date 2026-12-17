@@ -1,6 +1,27 @@
 {
-  "generated": "2026-12-17T14:41:14.937Z",
+  "generated": "2026-12-17T19:25:43.374Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's la...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "isoDate": "2026-12-17T18:53:08.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, M...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "isoDate": "2026-12-17T18:12:25.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Sign...",
+      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "isoDate": "2026-12-17T15:00:00.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
@@ -14,27 +35,6 @@
       "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse'...",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
       "isoDate": "2026-12-16T18:30:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade C...",
-      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "isoDate": "2026-12-16T18:20:59.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the ye...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "isoDate": "2026-12-16T16:33:19.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The co...",
-      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "isoDate": "2026-12-16T15:45:27.000Z"
     }
   ]
 }
