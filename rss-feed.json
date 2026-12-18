@@ -1,6 +1,13 @@
 {
-  "generated": "2026-12-17T23:11:36.910Z",
+  "generated": "2026-12-18T02:52:01.840Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egreg...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "isoDate": "2026-12-18T02:01:55.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "Congress found a guy they’re madder at than Jensen Huang",
@@ -28,13 +35,6 @@
       "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Sign...",
       "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
       "isoDate": "2026-12-17T15:00:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If...",
-      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "isoDate": "2026-12-17T13:30:00.000Z"
     }
   ]
 }
