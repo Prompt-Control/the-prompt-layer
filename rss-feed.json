@@ -1,6 +1,13 @@
 {
-  "generated": "2026-12-18T08:55:55.053Z",
+  "generated": "2026-12-18T15:28:30.392Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human sci...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "isoDate": "2026-12-18T13:00:03.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
@@ -28,13 +35,6 @@
       "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, M...",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
       "isoDate": "2026-12-17T18:12:25.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Sign...",
-      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "isoDate": "2026-12-17T15:00:00.000Z"
     }
   ]
 }
