@@ -1,6 +1,27 @@
 {
-  "generated": "2026-12-21T16:21:46.578Z",
+  "generated": "2026-12-21T23:18:29.422Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that ...",
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "isoDate": "2026-12-21T23:05:26.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday ...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "isoDate": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "summary": "This interview has been lightly edited by length and clarity. \nGreg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas a...",
+      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "isoDate": "2026-12-21T15:00:00.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "Instinct is the first AI agent given access to Amazon listings",
@@ -14,27 +35,6 @@
       "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his person...",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
       "isoDate": "2026-12-21T12:00:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company sa...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "isoDate": "2026-12-21T02:03:04.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "summary": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images\t\n\nOpenAI says it has solved one of mathematics' most fiendish open...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "isoDate": "2026-12-20T11:59:15.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "The year AI got better, and the backlash got worse",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cov...",
-      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "isoDate": "2026-12-19T15:00:00.000Z"
     }
   ]
 }
