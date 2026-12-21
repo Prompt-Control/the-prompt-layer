@@ -1,6 +1,20 @@
 {
-  "generated": "2026-12-21T06:31:25.087Z",
+  "generated": "2026-12-21T16:21:46.578Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Ins...",
+      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "isoDate": "2026-12-21T14:00:00.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "When we look at AI all we see is ourselves",
+      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his person...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "isoDate": "2026-12-21T12:00:00.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -21,20 +35,6 @@
       "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cov...",
       "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "isoDate": "2026-12-19T15:00:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Of course AI can’t make GTA VI",
-      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI...",
-      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "isoDate": "2026-12-19T14:00:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Our favorite Installer things of 2026",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm...",
-      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "isoDate": "2026-12-19T13:00:00.000Z"
     }
   ]
 }
