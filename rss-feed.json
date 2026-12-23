@@ -1,6 +1,20 @@
 {
-  "generated": "2026-12-22T19:41:35.739Z",
+  "generated": "2026-12-22T23:59:09.635Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature tha...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "isoDate": "2026-12-22T22:54:35.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "isoDate": "2026-12-22T19:43:10.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "Google admits AI search is making ‘far fewer people’ visit websites",
@@ -21,20 +35,6 @@
       "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that ...",
       "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
       "isoDate": "2026-12-21T23:05:26.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday ...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "isoDate": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "summary": "This interview has been lightly edited by length and clarity. \nGreg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas a...",
-      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "isoDate": "2026-12-21T15:00:00.000Z"
     }
   ]
 }
