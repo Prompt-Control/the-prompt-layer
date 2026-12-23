@@ -1,6 +1,13 @@
 {
-  "generated": "2026-12-23T04:45:45.336Z",
+  "generated": "2026-12-23T11:53:40.088Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "This $99 phone has a vibe-codable OS",
+      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The ...",
+      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "isoDate": "2026-12-23T10:39:56.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
@@ -28,13 +35,6 @@
       "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network ...",
       "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
       "isoDate": "2026-12-22T10:41:22.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that ...",
-      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "isoDate": "2026-12-21T23:05:26.000Z"
     }
   ]
 }
