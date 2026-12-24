@@ -1,6 +1,13 @@
 {
-  "generated": "2026-12-24T17:32:13.337Z",
+  "generated": "2026-12-24T22:15:18.118Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poor...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "isoDate": "2026-12-24T18:00:00.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
@@ -28,13 +35,6 @@
       "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caugh...",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
       "isoDate": "2026-12-23T16:07:21.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Claude is refusing to do a ton of math now",
-      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publ...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "isoDate": "2026-12-23T15:13:22.000Z"
     }
   ]
 }
