@@ -1,6 +1,13 @@
 {
-  "generated": "2026-12-24T03:48:56.216Z",
+  "generated": "2026-12-24T10:59:28.720Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "isoDate": "2026-12-24T10:50:37.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
@@ -28,13 +35,6 @@
       "summary": "This probably isn’t what Meta meant by facial blurring.\t\n\nLast month, I got a strange email from Meta. A spokesperson, Thomas Richards, reac...",
       "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
       "isoDate": "2026-12-23T12:30:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "No human in the loop",
-      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus\nImagine ...",
-      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "isoDate": "2026-12-23T12:00:00.000Z"
     }
   ]
 }
