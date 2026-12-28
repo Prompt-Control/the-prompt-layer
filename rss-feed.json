@@ -1,40 +1,40 @@
 {
-  "generated": "2026-12-28T08:55:02.974Z",
+  "generated": "2026-12-28T19:30:23.975Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become l...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "isoDate": "2026-12-28T15:13:10.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "I’m ready to hand my inbox over to AI",
+      "summary": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge\t\n\nI never want to look directly into m...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "isoDate": "2026-12-28T13:00:00.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "The year AI broke our faith in the written world",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of...",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "isoDate": "2026-12-28T12:30:00.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "The AI race to where?",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.\nWe hear so much about the great AI race - the ...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "isoDate": "2026-12-28T12:00:00.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "Jensen Huang and the dark side of the founder myth",
       "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and s...",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "isoDate": "2026-12-25T12:00:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poor...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "isoDate": "2026-12-24T18:00:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk thei...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "isoDate": "2026-12-24T13:08:03.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "The night sky is not your server farm",
-      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute powe...",
-      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "isoDate": "2026-12-24T12:00:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "isoDate": "2026-12-24T10:50:37.000Z"
     }
   ]
 }
