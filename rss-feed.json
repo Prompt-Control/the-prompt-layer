@@ -1,40 +1,40 @@
 {
-  "generated": "2026-12-29T10:08:08.218Z",
+  "generated": "2026-12-29T18:20:58.977Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months d...",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "isoDate": "2026-12-29T13:57:14.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "summary": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge\t\n\nClaude's version of Google Docs makes perfect sense. \nIf you ...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "isoDate": "2026-12-29T13:00:00.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put th...",
+      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "isoDate": "2026-12-29T13:00:00.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "isoDate": "2026-12-29T11:11:29.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
       "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become l...",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
       "isoDate": "2026-12-28T15:13:10.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "I’m ready to hand my inbox over to AI",
-      "summary": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge\t\n\nI never want to look directly into m...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "isoDate": "2026-12-28T13:00:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "The year AI broke our faith in the written world",
-      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of...",
-      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "isoDate": "2026-12-28T12:30:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "The AI race to where?",
-      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.\nWe hear so much about the great AI race - the ...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "isoDate": "2026-12-28T12:00:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and s...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "isoDate": "2026-12-25T12:00:00.000Z"
     }
   ]
 }
