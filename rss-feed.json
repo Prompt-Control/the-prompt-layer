@@ -1,6 +1,20 @@
 {
-  "generated": "2026-12-30T04:39:25.981Z",
+  "generated": "2026-12-30T12:22:13.789Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "The year AI hacked it all",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "isoDate": "2026-12-30T12:00:00.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better p...",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "isoDate": "2026-12-30T11:00:48.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
@@ -21,20 +35,6 @@
       "summary": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge\t\n\nClaude's version of Google Docs makes perfect sense. \nIf you ...",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
       "isoDate": "2026-12-29T13:00:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put th...",
-      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "isoDate": "2026-12-29T13:00:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "isoDate": "2026-12-29T11:11:29.000Z"
     }
   ]
 }
