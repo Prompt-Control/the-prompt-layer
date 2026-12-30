@@ -1,6 +1,13 @@
 {
-  "generated": "2026-12-29T18:20:58.977Z",
+  "generated": "2026-12-29T23:58:04.635Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "summary": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via ...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "isoDate": "2026-12-29T22:44:41.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "PlayStation has been training AI on your personal data for months",
@@ -28,13 +35,6 @@
       "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices...",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "isoDate": "2026-12-29T11:11:29.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become l...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "isoDate": "2026-12-28T15:13:10.000Z"
     }
   ]
 }
