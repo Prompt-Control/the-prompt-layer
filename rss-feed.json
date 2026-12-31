@@ -1,6 +1,13 @@
 {
-  "generated": "2026-12-31T07:29:31.275Z",
+  "generated": "2026-12-31T15:49:18.038Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "2026’s biggest power play",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually tha...",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "isoDate": "2026-12-31T12:00:00.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -28,13 +35,6 @@
       "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better p...",
       "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
       "isoDate": "2026-12-30T11:00:48.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "summary": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via ...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "isoDate": "2026-12-29T22:44:41.000Z"
     }
   ]
 }
