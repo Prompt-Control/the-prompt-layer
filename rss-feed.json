@@ -1,6 +1,20 @@
 {
-  "generated": "2027-01-01T10:22:10.600Z",
+  "generated": "2027-01-01T18:36:08.585Z",
   "items": [
+    {
+      "source": "The Verge AI",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more t...",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "isoDate": "2027-01-01T16:56:47.000Z"
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Meet the new tech laws of 2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy ...",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "isoDate": "2027-01-01T13:00:00.000Z"
+    },
     {
       "source": "The Verge AI",
       "title": "2026’s biggest power play",
@@ -21,20 +35,6 @@
       "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuo...",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
       "isoDate": "2026-12-30T13:00:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "The year AI hacked it all",
-      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the...",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "isoDate": "2026-12-30T12:00:00.000Z"
-    },
-    {
-      "source": "The Verge AI",
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better p...",
-      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "isoDate": "2026-12-30T11:00:48.000Z"
     }
   ]
 }
